@@ -5,7 +5,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://thescottyb.github.io/Ampere-marketing/"),
   title: { default: "Ampere — Interactive Plasma Lab", template: "%s — Ampere" },
   description: "Interactive, offline plasma-physics simulations and transparent educational calculators for iPhone and iPad.",
-  icons: { icon: "/favicon.png", shortcut: "/favicon.png" },
+  icons: {
+    icon: "https://thescottyb.github.io/Ampere-marketing/favicon.png",
+    shortcut: "https://thescottyb.github.io/Ampere-marketing/favicon.png",
+  },
   openGraph: {
     title: "Ampere — Interactive Plasma Lab",
     description: "Plasma physics, made explorable.",
